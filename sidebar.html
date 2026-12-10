@@ -1,0 +1,72 @@
+<!doctype html>
+<meta charset="utf-8">
+<style>
+  :root { --bg: #1c1b22; --card: #2b2a33; --field: #393844; --text: #fbfbfe; --muted: #a3a2ae; --accent: #7565f0; color-scheme: dark; }
+  @media (prefers-color-scheme: light) {
+    :root { --bg: #f3f2f7; --card: #fff; --field: #ebeaf1; --text: #17161d; --muted: #686775; color-scheme: light; }
+  }
+  body { margin: 0; padding: 0 10px 14px; background: var(--bg); color: var(--text); font: 13px system-ui, sans-serif; }
+  header { position: sticky; top: 0; z-index: 1; background: var(--bg); padding: 12px 0 10px; }
+  .top { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin: 0 2px 10px; }
+  label { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; }
+  select { font: inherit; color: inherit; background: var(--card); border: 0; border-radius: 8px; padding: 4px 6px; }
+  #enabled { appearance: none; width: 36px; height: 20px; margin: 0; border-radius: 10px; cursor: pointer; background: radial-gradient(circle at 10px 50%, #fff 7px, transparent 8px) #85848f; }
+  #enabled:checked { background: radial-gradient(circle at 26px 50%, #fff 7px, transparent 8px) var(--accent); }
+  button, input { font: inherit; color: inherit; border: 0; border-radius: 8px; min-width: 0; }
+  button { background: none; cursor: pointer; }
+  button:hover:enabled { background: var(--field); }
+  button:disabled { opacity: .35; cursor: default; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .card, #total { background: var(--card); border-radius: 12px; }
+  .card { padding: 8px; margin-bottom: 8px; }
+  .line, .nav { display: flex; align-items: center; gap: 6px; }
+  .nav { gap: 2px; font-variant-numeric: tabular-nums; }
+  .nav button { width: 28px; height: 28px; }
+  #total { padding: 5px 6px 5px 12px; }
+  #total span { flex: 1; }
+  .line input:not([type=color]) { flex: 1; width: 0; background: var(--field); padding: 7px 8px; }
+  .line .word { font-weight: 600; }
+  input[type=color] { appearance: none; flex: none; width: 20px; height: 20px; padding: 0; background: none; cursor: pointer; }
+  input[type=color]::-moz-color-swatch { border: 2px solid var(--muted); border-radius: 50%; }
+  .del { width: 22px; height: 24px; padding: 0; font-size: 17px; color: var(--muted); }
+  .tools { justify-content: space-between; flex-wrap: wrap; margin-top: 6px; }
+  .seg { display: flex; padding: 2px; border-radius: 8px; background: var(--field); }
+  .seg button { padding: 3px 8px; font-size: 12px; color: var(--muted); border-radius: 6px; }
+  .seg button[aria-pressed=true] { background: var(--accent); color: #fff; }
+  .tools .nav span { min-width: 46px; text-align: center; color: var(--muted); }
+  #add { width: 100%; padding: 9px; border: 1px dashed var(--muted); border-radius: 12px; }
+</style>
+<header>
+  <div class="top">
+    <label><input type="checkbox" id="enabled"><span data-i18n="highlight"></span></label>
+    <select id="lang" data-title="language">
+      <option value="auto" data-i18n="auto"></option>
+      <option value="en">English</option>
+      <option value="ru">Русский</option>
+      <option value="de">Deutsch</option>
+      <option value="es">Español</option>
+      <option value="fr">Français</option>
+      <option value="zh_CN">简体中文</option>
+      <option value="ja">日本語</option>
+    </select>
+  </div>
+  <div class="nav" id="total"><span></span><button data-title="prev">↑</button><button data-title="next">↓</button></div>
+</header>
+<main id="rows"></main>
+<button id="add">+ <span data-i18n="add"></span></button>
+<template id="row">
+  <section class="card">
+    <div class="line">
+      <input type="color" data-title="color">
+      <input class="word" data-placeholder="word">
+      <input data-placeholder="note">
+      <button class="del" data-title="delete">×</button>
+    </div>
+    <div class="line tools">
+      <div class="seg" data-title="match"><button data-i18n="partial"></button><button data-i18n="exact"></button></div>
+      <div class="nav"><button data-title="prev">↑</button><span></span><button data-title="next">↓</button></div>
+    </div>
+  </section>
+</template>
+<script src="i18n.js"></script>
+<script src="sidebar.js"></script>
