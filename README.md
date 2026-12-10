@@ -1,0 +1,1 @@
+# -SFWH-Simple-Firefox-Word-Highlighter-
