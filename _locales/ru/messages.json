@@ -1,0 +1,50 @@
+{
+  "extName": {
+    "message": "Подсветка слов"
+  },
+  "extDescription": {
+    "message": "Подсвечивает слова из вашего списка на страницах и показывает аннотации при наведении."
+  },
+  "highlight": {
+    "message": "Подсветка"
+  },
+  "found": {
+    "message": "Найдено: "
+  },
+  "prev": {
+    "message": "Предыдущее"
+  },
+  "next": {
+    "message": "Следующее"
+  },
+  "word": {
+    "message": "Слово"
+  },
+  "note": {
+    "message": "Аннотация"
+  },
+  "color": {
+    "message": "Цвет подсветки"
+  },
+  "delete": {
+    "message": "Удалить"
+  },
+  "match": {
+    "message": "Совпадение"
+  },
+  "partial": {
+    "message": "Частично"
+  },
+  "exact": {
+    "message": "Точно"
+  },
+  "add": {
+    "message": "Добавить слово"
+  },
+  "auto": {
+    "message": "Авто"
+  },
+  "language": {
+    "message": "Язык"
+  }
+}

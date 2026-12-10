@@ -1,0 +1,50 @@
+{
+  "extName": {
+    "message": "Resaltador de palabras"
+  },
+  "extDescription": {
+    "message": "Resalta en las páginas las palabras de tu lista y muestra tus notas al pasar el cursor."
+  },
+  "highlight": {
+    "message": "Resaltado"
+  },
+  "found": {
+    "message": "Encontradas: "
+  },
+  "prev": {
+    "message": "Coincidencia anterior"
+  },
+  "next": {
+    "message": "Coincidencia siguiente"
+  },
+  "word": {
+    "message": "Palabra"
+  },
+  "note": {
+    "message": "Nota"
+  },
+  "color": {
+    "message": "Color de resaltado"
+  },
+  "delete": {
+    "message": "Eliminar"
+  },
+  "match": {
+    "message": "Tipo de coincidencia"
+  },
+  "partial": {
+    "message": "Parcial"
+  },
+  "exact": {
+    "message": "Exacta"
+  },
+  "add": {
+    "message": "Añadir palabra"
+  },
+  "auto": {
+    "message": "Auto"
+  },
+  "language": {
+    "message": "Idioma"
+  }
+}

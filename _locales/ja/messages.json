@@ -1,0 +1,50 @@
+{
+  "extName": {
+    "message": "単語ハイライター"
+  },
+  "extDescription": {
+    "message": "リストの単語をウェブページ上で強調表示し、マウスを重ねると注釈を表示します。"
+  },
+  "highlight": {
+    "message": "ハイライト"
+  },
+  "found": {
+    "message": "一致："
+  },
+  "prev": {
+    "message": "前へ"
+  },
+  "next": {
+    "message": "次へ"
+  },
+  "word": {
+    "message": "単語"
+  },
+  "note": {
+    "message": "注釈"
+  },
+  "color": {
+    "message": "ハイライトの色"
+  },
+  "delete": {
+    "message": "削除"
+  },
+  "match": {
+    "message": "一致方法"
+  },
+  "partial": {
+    "message": "部分一致"
+  },
+  "exact": {
+    "message": "完全一致"
+  },
+  "add": {
+    "message": "単語を追加"
+  },
+  "auto": {
+    "message": "自動"
+  },
+  "language": {
+    "message": "言語"
+  }
+}

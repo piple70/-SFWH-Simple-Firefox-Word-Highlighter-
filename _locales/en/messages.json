@@ -1,0 +1,50 @@
+{
+  "extName": {
+    "message": "Word Highlighter"
+  },
+  "extDescription": {
+    "message": "Highlights words from your list on web pages and shows your notes on hover."
+  },
+  "highlight": {
+    "message": "Highlighting"
+  },
+  "found": {
+    "message": "Found: "
+  },
+  "prev": {
+    "message": "Previous match"
+  },
+  "next": {
+    "message": "Next match"
+  },
+  "word": {
+    "message": "Word"
+  },
+  "note": {
+    "message": "Note"
+  },
+  "color": {
+    "message": "Highlight color"
+  },
+  "delete": {
+    "message": "Delete"
+  },
+  "match": {
+    "message": "Match type"
+  },
+  "partial": {
+    "message": "Partial"
+  },
+  "exact": {
+    "message": "Exact"
+  },
+  "add": {
+    "message": "Add word"
+  },
+  "auto": {
+    "message": "Auto"
+  },
+  "language": {
+    "message": "Language"
+  }
+}

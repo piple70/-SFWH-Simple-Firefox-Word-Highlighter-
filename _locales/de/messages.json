@@ -1,0 +1,50 @@
+{
+  "extName": {
+    "message": "Wort-Markierer"
+  },
+  "extDescription": {
+    "message": "Hebt Wörter aus deiner Liste auf Webseiten hervor und zeigt Notizen beim Überfahren mit der Maus."
+  },
+  "highlight": {
+    "message": "Hervorhebung"
+  },
+  "found": {
+    "message": "Gefunden: "
+  },
+  "prev": {
+    "message": "Vorheriger Treffer"
+  },
+  "next": {
+    "message": "Nächster Treffer"
+  },
+  "word": {
+    "message": "Wort"
+  },
+  "note": {
+    "message": "Notiz"
+  },
+  "color": {
+    "message": "Markierungsfarbe"
+  },
+  "delete": {
+    "message": "Löschen"
+  },
+  "match": {
+    "message": "Suchmodus"
+  },
+  "partial": {
+    "message": "Teilweise"
+  },
+  "exact": {
+    "message": "Exakt"
+  },
+  "add": {
+    "message": "Wort hinzufügen"
+  },
+  "auto": {
+    "message": "Auto"
+  },
+  "language": {
+    "message": "Sprache"
+  }
+}

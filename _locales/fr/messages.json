@@ -1,0 +1,50 @@
+{
+  "extName": {
+    "message": "Surligneur de mots"
+  },
+  "extDescription": {
+    "message": "Surligne les mots de votre liste sur les pages web et affiche vos notes au survol."
+  },
+  "highlight": {
+    "message": "Surlignage"
+  },
+  "found": {
+    "message": "Trouvés : "
+  },
+  "prev": {
+    "message": "Résultat précédent"
+  },
+  "next": {
+    "message": "Résultat suivant"
+  },
+  "word": {
+    "message": "Mot"
+  },
+  "note": {
+    "message": "Note"
+  },
+  "color": {
+    "message": "Couleur de surlignage"
+  },
+  "delete": {
+    "message": "Supprimer"
+  },
+  "match": {
+    "message": "Type de correspondance"
+  },
+  "partial": {
+    "message": "Partielle"
+  },
+  "exact": {
+    "message": "Exacte"
+  },
+  "add": {
+    "message": "Ajouter un mot"
+  },
+  "auto": {
+    "message": "Auto"
+  },
+  "language": {
+    "message": "Langue"
+  }
+}

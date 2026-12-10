@@ -1,0 +1,50 @@
+{
+  "extName": {
+    "message": "单词高亮"
+  },
+  "extDescription": {
+    "message": "在网页上高亮显示词表中的单词，悬停时显示注释。"
+  },
+  "highlight": {
+    "message": "高亮"
+  },
+  "found": {
+    "message": "匹配："
+  },
+  "prev": {
+    "message": "上一个"
+  },
+  "next": {
+    "message": "下一个"
+  },
+  "word": {
+    "message": "单词"
+  },
+  "note": {
+    "message": "注释"
+  },
+  "color": {
+    "message": "高亮颜色"
+  },
+  "delete": {
+    "message": "删除"
+  },
+  "match": {
+    "message": "匹配方式"
+  },
+  "partial": {
+    "message": "部分"
+  },
+  "exact": {
+    "message": "精确"
+  },
+  "add": {
+    "message": "添加单词"
+  },
+  "auto": {
+    "message": "自动"
+  },
+  "language": {
+    "message": "语言"
+  }
+}
